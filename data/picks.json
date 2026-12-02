@@ -5,120 +5,30 @@
  "min_prob": 50.0,
  "log_edge": 5.0,
  "log_prob": 55.0,
- "updated": "2026-11-30T20:46:55.705013+00:00",
+ "updated": "2026-12-02T05:21:38.050519+00:00",
  "diag": {
   "nba": {
+   "partidos": 11,
+   "con_cuotas": 11,
+   "con_winamax": 11
+  },
+  "euroleague": {
    "partidos": 7,
    "con_cuotas": 7,
    "con_winamax": 7
-  },
-  "euroleague": {
-   "partidos": 0,
-   "con_cuotas": 0,
-   "con_winamax": 0
   }
  },
  "leagues": {
   "nba": [
    {
-    "id": "162f2ba4faa79fcb40684730850ad756",
-    "time": "2026-12-01T00:10:00Z",
-    "note": "Bajas y dudas — Hornets: Dennis Schroder (baja), Kon Knueppel (baja). Wizards: Felix Okpara (Suspension), Tristan Vukcevic (baja), Justin Champagnie (baja), Jamir Watkins (baja). Sin apuestas de valor; estas son las más probables.",
+    "id": "553f927b33101f213f02080af0b0aa8f",
+    "time": "2026-12-03T00:10:00Z",
+    "note": "Bajas y dudas — 76ers: Dean Wade (baja), Jaylen Brown (baja), Ariel Hukporti (baja). Nuggets: Christian Braun (duda), Spencer Jones (baja). Sin apuestas de valor; estas son las más probables.",
     "home": {
-     "name": "Charlotte Hornets",
-     "color": "#00788c",
-     "abbr": "CHA",
-     "logo": "https://cdn.nba.com/logos/nba/1610612766/global/L/logo.svg"
-    },
-    "away": {
-     "name": "Washington Wizards",
-     "color": "#e31837",
-     "abbr": "WAS",
-     "logo": "https://cdn.nba.com/logos/nba/1610612764/global/L/logo.svg"
-    },
-    "picks": [
-     {
-      "market": "Resultado",
-      "selection": "Gana Charlotte Hornets",
-      "odds": 1.52,
-      "prob": 59.4,
-      "edge": -6.4,
-      "k": [
-       "h2h",
-       "Charlotte Hornets",
-       null,
-       null
-      ],
-      "rec": true,
-      "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 59%, pero Winamax paga 1.52 (implica un 66%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
-     },
-     {
-      "market": "Puntos de jugador",
-      "selection": "Trae Young menos de 16,5",
-      "odds": 1.77,
-      "prob": 53.7,
-      "edge": 0,
-      "k": [
-       "player_points",
-       "Under",
-       "Trae Young",
-       16.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 54% y el mejor precio que he visto es 1.77 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
-     },
-     {
-      "market": "Puntos de jugador",
-      "selection": "Kyshawn George menos de 16,5",
-      "odds": 1.8,
-      "prob": 53.0,
-      "edge": 0,
-      "k": [
-       "player_points",
-       "Under",
-       "Kyshawn George",
-       16.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 53% y el mejor precio que he visto es 1.80 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
-     }
-    ],
-    "verdict": {
-     "level": "pass",
-     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
-    },
-    "summary": [
-     "Favorito del mercado: Charlotte Hornets, con un 59% de probabilidad de ganar (Winamax paga 1.52).",
-     "Hándicap habitual: Charlotte Hornets -3,5 (16 casas).",
-     "El mercado espera unos 213,5 puntos en total (18 casas)."
-    ],
-    "inj": {
-     "home": [
-      "Dennis Schroder (baja)",
-      "Kon Knueppel (baja)"
-     ],
-     "away": [
-      "Felix Okpara (Suspension)",
-      "Tristan Vukcevic (baja)",
-      "Justin Champagnie (baja)",
-      "Jamir Watkins (baja)"
-     ]
-    }
-   },
-   {
-    "id": "de9f19b83a0f6edafafcecfa5b541362",
-    "time": "2026-12-01T00:10:00Z",
-    "note": "Bajas y dudas — Pistons: Paul Reed (duda), Kevin Huerter (duda), Duncan Robinson (baja), Jalen Duren (baja). Nuggets: Spencer Jones (baja), Aaron Gordon (duda), DeMar DeRozan (duda), Christian Braun (duda). Sin apuestas de valor; estas son las más probables.",
-    "home": {
-     "name": "Detroit Pistons",
-     "color": "#c8102e",
-     "abbr": "DET",
-     "logo": "https://cdn.nba.com/logos/nba/1610612765/global/L/logo.svg"
+     "name": "Philadelphia 76ers",
+     "color": "#006bb6",
+     "abbr": "PHI",
+     "logo": "https://cdn.nba.com/logos/nba/1610612755/global/L/logo.svg"
     },
     "away": {
      "name": "Denver Nuggets",
@@ -129,10 +39,99 @@
     "picks": [
      {
       "market": "Resultado",
+      "selection": "Gana Denver Nuggets",
+      "odds": 1.35,
+      "prob": 65.3,
+      "edge": -8.8,
+      "k": [
+       "h2h",
+       "Denver Nuggets",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 65%, pero Winamax paga 1.35 (implica un 74%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 225,5",
+      "odds": 1.83,
+      "prob": 51.3,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       225.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 51% y el mejor precio que he visto es 1.83 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Denver Nuggets -5,5",
+      "odds": 1.95,
+      "prob": 49.9,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Denver Nuggets",
+       null,
+       -5.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 8 casas le dan un 50% y el mejor precio que he visto es 1.95 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Denver Nuggets, con un 65% de probabilidad de ganar (Winamax paga 1.35).",
+     "Hándicap habitual: Denver Nuggets -5,5 (8 casas).",
+     "El mercado espera unos 224,5 puntos en total (11 casas)."
+    ],
+    "inj": {
+     "home": [
+      "Dean Wade (baja)",
+      "Jaylen Brown (baja)",
+      "Ariel Hukporti (baja)"
+     ],
+     "away": [
+      "Christian Braun (duda)",
+      "Spencer Jones (baja)"
+     ]
+    }
+   },
+   {
+    "id": "3b94066b7b4f0aebb4edf86db90eedfe",
+    "time": "2026-12-03T00:10:00Z",
+    "note": "Bajas y dudas — Pistons: Jalen Duren (baja), Cade Cunningham (baja), Paul Reed (duda), Kevin Huerter (duda). Grizzlies: Zach Edey (baja), Scotty Pippen Jr. (baja), Cameron Boozer (baja), Jerami Grant (baja). Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Detroit Pistons",
+     "color": "#c8102e",
+     "abbr": "DET",
+     "logo": "https://cdn.nba.com/logos/nba/1610612765/global/L/logo.svg"
+    },
+    "away": {
+     "name": "Memphis Grizzlies",
+     "color": "#5d76a9",
+     "abbr": "MEM",
+     "logo": "https://cdn.nba.com/logos/nba/1610612763/global/L/logo.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
       "selection": "Gana Detroit Pistons",
-      "odds": 1.72,
-      "prob": 54.3,
-      "edge": -3.9,
+      "odds": 1.27,
+      "prob": 70.8,
+      "edge": -8.0,
       "k": [
        "h2h",
        "Detroit Pistons",
@@ -141,39 +140,39 @@
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 54%, pero Winamax paga 1.72 (implica un 58%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 71%, pero Winamax paga 1.27 (implica un 79%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
-      "market": "Puntos de jugador",
-      "selection": "Javonte Green menos de 9,5",
-      "odds": 1.74,
-      "prob": 54.2,
+      "market": "Total de puntos",
+      "selection": "Menos de 217,5",
+      "odds": 1.88,
+      "prob": 50.5,
       "edge": 0,
       "k": [
-       "player_points",
+       "totals",
        "Under",
-       "Javonte Green",
-       9.5
+       null,
+       217.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 54% y el mejor precio que he visto es 1.74 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 50% y el mejor precio que he visto es 1.88 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
-      "market": "Puntos de jugador",
-      "selection": "Aaron Gordon menos de 12,5",
-      "odds": 1.78,
-      "prob": 53.1,
+      "market": "Hándicap",
+      "selection": "Detroit Pistons -7,5",
+      "odds": 1.95,
+      "prob": 50.2,
       "edge": 0,
       "k": [
-       "player_points",
-       "Under",
-       "Aaron Gordon",
-       12.5
+       "spreads",
+       "Detroit Pistons",
+       null,
+       -7.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 53% y el mejor precio que he visto es 1.78 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 12 casas le dan un 50% y el mejor precio que he visto es 1.95 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -183,89 +182,89 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Detroit Pistons, con un 54% de probabilidad de ganar (Winamax paga 1.72).",
-     "Hándicap habitual: Detroit Pistons -2 (16 casas).",
-     "El mercado espera unos 219,5 puntos en total (18 casas)."
+     "Favorito del mercado: Detroit Pistons, con un 71% de probabilidad de ganar (Winamax paga 1.27).",
+     "Hándicap habitual: Detroit Pistons -7,5 (13 casas).",
+     "El mercado espera unos 216,5 puntos en total (12 casas)."
     ],
     "inj": {
      "home": [
+      "Jalen Duren (baja)",
+      "Cade Cunningham (baja)",
       "Paul Reed (duda)",
-      "Kevin Huerter (duda)",
-      "Duncan Robinson (baja)",
-      "Jalen Duren (baja)"
+      "Kevin Huerter (duda)"
      ],
      "away": [
-      "Spencer Jones (baja)",
-      "Aaron Gordon (duda)",
-      "DeMar DeRozan (duda)",
-      "Christian Braun (duda)"
+      "Zach Edey (baja)",
+      "Scotty Pippen Jr. (baja)",
+      "Cameron Boozer (baja)",
+      "Jerami Grant (baja)"
      ]
     }
    },
    {
-    "id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
-    "time": "2026-12-01T00:40:00Z",
-    "note": "Bajas y dudas — Nets: Moritz Wagner (baja), Nolan Traore (baja). Thunder: Jaylin Williams (baja), Aday Mara (baja), Nikola Topic (baja), Jalen Williams (baja). Sin apuestas de valor; estas son las más probables.",
+    "id": "5facc89070f97fbf6de9a946d1560265",
+    "time": "2026-12-03T00:40:00Z",
+    "note": "Bajas y dudas — Hornets: Dennis Schroder (baja), Kon Knueppel (baja). Sin apuestas de valor; estas son las más probables.",
     "home": {
-     "name": "Brooklyn Nets",
-     "color": "#5b5f66",
-     "abbr": "BKN",
-     "logo": "https://cdn.nba.com/logos/nba/1610612751/global/L/logo.svg"
+     "name": "Boston Celtics",
+     "color": "#007a33",
+     "abbr": "BOS",
+     "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg"
     },
     "away": {
-     "name": "Oklahoma City Thunder",
-     "color": "#007ac1",
-     "abbr": "OKC",
-     "logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg"
+     "name": "Charlotte Hornets",
+     "color": "#00788c",
+     "abbr": "CHA",
+     "logo": "https://cdn.nba.com/logos/nba/1610612766/global/L/logo.svg"
     },
     "picks": [
      {
       "market": "Resultado",
-      "selection": "Gana Oklahoma City Thunder",
-      "odds": 1.26,
-      "prob": 74.3,
-      "edge": -5.1,
+      "selection": "Gana Charlotte Hornets",
+      "odds": 4.0,
+      "prob": 18.0,
+      "edge": -7.0,
       "k": [
        "h2h",
-       "Oklahoma City Thunder",
+       "Charlotte Hornets",
        null,
        null
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 74%, pero Winamax paga 1.26 (implica un 79%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 18%, pero Winamax paga 4.00 (implica un 25%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
-      "market": "Puntos de jugador",
-      "selection": "Jared McCain más de 13,5",
-      "odds": 1.75,
-      "prob": 54.7,
+      "market": "Hándicap",
+      "selection": "Charlotte Hornets +12,5",
+      "odds": 1.92,
+      "prob": 50.6,
       "edge": 0,
       "k": [
-       "player_points",
-       "Over",
-       "Jared McCain",
-       13.5
+       "spreads",
+       "Charlotte Hornets",
+       null,
+       12.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 55% y el mejor precio que he visto es 1.75 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 51% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
-      "market": "Puntos de jugador",
-      "selection": "Bennett Stirtz más de 6,5",
-      "odds": 1.8,
-      "prob": 52.7,
+      "market": "Total de puntos",
+      "selection": "Más de 206,5",
+      "odds": 1.93,
+      "prob": 50.3,
       "edge": 0,
       "k": [
-       "player_points",
+       "totals",
        "Over",
-       "Bennett Stirtz",
-       6.5
+       null,
+       206.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 53% y el mejor precio que he visto es 1.80 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 12 casas le dan un 50% y el mejor precio que he visto es 1.93 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -275,32 +274,300 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Oklahoma City Thunder, con un 74% de probabilidad de ganar (Winamax paga 1.26).",
-     "Hándicap habitual: Oklahoma City Thunder -9,5 (18 casas).",
-     "El mercado espera unos 225 puntos en total (18 casas)."
+     "Favorito del mercado: Boston Celtics, con un 82% de probabilidad de ganar (Winamax paga 1.10).",
+     "Hándicap habitual: Boston Celtics -12,5 (15 casas).",
+     "El mercado espera unos 206,5 puntos en total (15 casas)."
     ],
     "inj": {
-     "home": [
-      "Moritz Wagner (baja)",
-      "Nolan Traore (baja)"
-     ],
+     "home": [],
      "away": [
-      "Jaylin Williams (baja)",
-      "Aday Mara (baja)",
-      "Nikola Topic (baja)",
-      "Jalen Williams (baja)"
+      "Dennis Schroder (baja)",
+      "Kon Knueppel (baja)"
      ]
     }
    },
    {
-    "id": "d9f21ab3a43255f67dd938ca8cb7fed9",
-    "time": "2026-12-01T00:40:00Z",
-    "note": "Bajas y dudas — Rockets: Isaiah Crawford (baja). Sin apuestas de valor; estas son las más probables.",
+    "id": "d89cd439ff435e1db83d44923cf86a8b",
+    "time": "2026-12-03T01:10:00Z",
+    "note": "Bajas y dudas — Hawks: Jock Landale (baja), Asa Newell (baja), CJ McCollum (baja), Mouhamed Gueye (baja). Pacers: Tyrese Haliburton (baja), Johnny Furphy (baja), Ben Sheppard (baja). Sin apuestas de valor; estas son las más probables.",
     "home": {
-     "name": "Houston Rockets",
-     "color": "#ce1141",
-     "abbr": "HOU",
-     "logo": "https://cdn.nba.com/logos/nba/1610612745/global/L/logo.svg"
+     "name": "Atlanta Hawks",
+     "color": "#e03a3e",
+     "abbr": "ATL",
+     "logo": "https://cdn.nba.com/logos/nba/1610612737/global/L/logo.svg"
+    },
+    "away": {
+     "name": "Indiana Pacers",
+     "color": "#fdbb30",
+     "abbr": "IND",
+     "logo": "https://cdn.nba.com/logos/nba/1610612754/global/L/logo.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Atlanta Hawks",
+      "odds": 1.32,
+      "prob": 67.5,
+      "edge": -8.3,
+      "k": [
+       "h2h",
+       "Atlanta Hawks",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 68%, pero Winamax paga 1.32 (implica un 76%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 230,5",
+      "odds": 1.88,
+      "prob": 51.1,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       230.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 5 casas le dan un 51% y el mejor precio que he visto es 1.88 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Atlanta Hawks -6,5",
+      "odds": 1.96,
+      "prob": 50.3,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Atlanta Hawks",
+       null,
+       -6.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 8 casas le dan un 50% y el mejor precio que he visto es 1.96 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Atlanta Hawks, con un 67% de probabilidad de ganar (Winamax paga 1.32).",
+     "Hándicap habitual: Atlanta Hawks -6,5 (9 casas).",
+     "El mercado espera unos 230,5 puntos en total (9 casas)."
+    ],
+    "inj": {
+     "home": [
+      "Jock Landale (baja)",
+      "Asa Newell (baja)",
+      "CJ McCollum (baja)",
+      "Mouhamed Gueye (baja)"
+     ],
+     "away": [
+      "Tyrese Haliburton (baja)",
+      "Johnny Furphy (baja)",
+      "Ben Sheppard (baja)"
+     ]
+    }
+   },
+   {
+    "id": "08eea00093454e2dd82966653810392e",
+    "time": "2026-12-03T01:10:00Z",
+    "note": "Bajas y dudas — Thunder: Jaylin Williams (baja), Jalen Williams (baja), Thomas Sorber (baja), Cason Wallace (baja). Nets: Moritz Wagner (baja), Nolan Traore (baja). Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Oklahoma City Thunder",
+     "color": "#007ac1",
+     "abbr": "OKC",
+     "logo": "https://cdn.nba.com/logos/nba/1610612760/global/L/logo.svg"
+    },
+    "away": {
+     "name": "Brooklyn Nets",
+     "color": "#5b5f66",
+     "abbr": "BKN",
+     "logo": "https://cdn.nba.com/logos/nba/1610612751/global/L/logo.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Brooklyn Nets",
+      "odds": 3.85,
+      "prob": 19.1,
+      "edge": -6.9,
+      "k": [
+       "h2h",
+       "Brooklyn Nets",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 19%, pero Winamax paga 3.85 (implica un 26%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Brooklyn Nets +12,5",
+      "odds": 1.85,
+      "prob": 51.3,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Brooklyn Nets",
+       null,
+       12.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 4 casas le dan un 51% y el mejor precio que he visto es 1.85 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Más de 221,5",
+      "odds": 1.94,
+      "prob": 50.7,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Over",
+       null,
+       221.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 12 casas le dan un 51% y el mejor precio que he visto es 1.94 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Oklahoma City Thunder, con un 81% de probabilidad de ganar (Winamax paga 1.12).",
+     "Hándicap habitual: Oklahoma City Thunder -11,5 (15 casas).",
+     "El mercado espera unos 221,5 puntos en total (15 casas)."
+    ],
+    "inj": {
+     "home": [
+      "Jaylin Williams (baja)",
+      "Jalen Williams (baja)",
+      "Thomas Sorber (baja)",
+      "Cason Wallace (baja)"
+     ],
+     "away": [
+      "Moritz Wagner (baja)",
+      "Nolan Traore (baja)"
+     ]
+    }
+   },
+   {
+    "id": "f329f72e7960849140f1eff6f520faec",
+    "time": "2026-12-03T01:10:00Z",
+    "note": "Bajas y dudas — Mavericks: Tobi Lawal (baja), Marcus Sasser (baja), Tarik Biberovic (baja), Caleb Martin (duda). Magic: Paolo Banchero (baja), Izaiyah Nelson (baja), Jonathan Isaac (baja), Noah Penda (baja). Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Dallas Mavericks",
+     "color": "#00538c",
+     "abbr": "DAL",
+     "logo": "https://cdn.nba.com/logos/nba/1610612742/global/L/logo.svg"
+    },
+    "away": {
+     "name": "Orlando Magic",
+     "color": "#0077c0",
+     "abbr": "ORL",
+     "logo": "https://cdn.nba.com/logos/nba/1610612753/global/L/logo.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Dallas Mavericks",
+      "odds": 1.66,
+      "prob": 52.0,
+      "edge": -8.3,
+      "k": [
+       "h2h",
+       "Dallas Mavericks",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 52%, pero Winamax paga 1.66 (implica un 60%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 220,5",
+      "odds": 1.79,
+      "prob": 53.0,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       220.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 53% y el mejor precio que he visto es 1.79 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Dallas Mavericks -0,5",
+      "odds": 1.88,
+      "prob": 50.7,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Dallas Mavericks",
+       null,
+       -0.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 51% y el mejor precio que he visto es 1.88 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Dallas Mavericks, con un 52% de probabilidad de ganar (Winamax paga 1.66).",
+     "Hándicap habitual: Dallas Mavericks -1,5 (13 casas).",
+     "El mercado espera unos 218,5 puntos en total (15 casas)."
+    ],
+    "inj": {
+     "home": [
+      "Tobi Lawal (baja)",
+      "Marcus Sasser (baja)",
+      "Tarik Biberovic (baja)",
+      "Caleb Martin (duda)"
+     ],
+     "away": [
+      "Paolo Banchero (baja)",
+      "Izaiyah Nelson (baja)",
+      "Jonathan Isaac (baja)",
+      "Noah Penda (baja)"
+     ]
+    }
+   },
+   {
+    "id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+    "time": "2026-12-03T01:10:00Z",
+    "note": "Bajas y dudas — Pelicans: Yves Missi (duda), Bennedict Mathurin (duda), Trey Murphy III (duda), Herbert Jones (duda). Lakers: Matisse Thybulle (duda). Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "New Orleans Pelicans",
+     "color": "#85714d",
+     "abbr": "NOP",
+     "logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg"
     },
     "away": {
      "name": "Los Angeles Lakers",
@@ -311,135 +578,51 @@
     "picks": [
      {
       "market": "Resultado",
-      "selection": "Gana Houston Rockets",
-      "odds": 1.41,
-      "prob": 65.9,
-      "edge": -5.0,
+      "selection": "Gana Los Angeles Lakers",
+      "odds": 1.19,
+      "prob": 75.6,
+      "edge": -8.4,
       "k": [
        "h2h",
-       "Houston Rockets",
+       "Los Angeles Lakers",
        null,
        null
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 66%, pero Winamax paga 1.41 (implica un 71%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
-     },
-     {
-      "market": "Puntos de jugador",
-      "selection": "Alperen Sengun menos de 20,5",
-      "odds": 1.72,
-      "prob": 54.8,
-      "edge": 0,
-      "k": [
-       "player_points",
-       "Under",
-       "Alperen Sengun",
-       20.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 55% y el mejor precio que he visto es 1.72 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
-     },
-     {
-      "market": "Puntos de jugador",
-      "selection": "Jabari Smith Jr más de 13,5",
-      "odds": 1.8,
-      "prob": 52.9,
-      "edge": 0,
-      "k": [
-       "player_points",
-       "Over",
-       "Jabari Smith Jr",
-       13.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 53% y el mejor precio que he visto es 1.80 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
-     }
-    ],
-    "verdict": {
-     "level": "pass",
-     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
-    },
-    "summary": [
-     "Favorito del mercado: Houston Rockets, con un 66% de probabilidad de ganar (Winamax paga 1.41).",
-     "Hándicap habitual: Houston Rockets -6 (16 casas).",
-     "El mercado espera unos 221,5 puntos en total (18 casas)."
-    ],
-    "inj": {
-     "home": [
-      "Isaiah Crawford (baja)"
-     ],
-     "away": []
-    }
-   },
-   {
-    "id": "31e81e4a50181633553a1cc4f91472de",
-    "time": "2026-12-01T01:10:00Z",
-    "note": "Bajas y dudas — Mavericks: Daniel Gafford (duda), Caleb Martin (duda), Tobi Lawal (baja), Dereck Lively II (baja). Celtics: Mitchell Robinson (baja), Paul George (baja). Sin apuestas de valor; estas son las más probables.",
-    "home": {
-     "name": "Dallas Mavericks",
-     "color": "#00538c",
-     "abbr": "DAL",
-     "logo": "https://cdn.nba.com/logos/nba/1610612742/global/L/logo.svg"
-    },
-    "away": {
-     "name": "Boston Celtics",
-     "color": "#007a33",
-     "abbr": "BOS",
-     "logo": "https://cdn.nba.com/logos/nba/1610612738/global/L/logo.svg"
-    },
-    "picks": [
-     {
-      "market": "Resultado",
-      "selection": "Gana Boston Celtics",
-      "odds": 1.68,
-      "prob": 54.8,
-      "edge": -4.7,
-      "k": [
-       "h2h",
-       "Boston Celtics",
-       null,
-       null
-      ],
-      "rec": true,
-      "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 55%, pero Winamax paga 1.68 (implica un 60%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
-     },
-     {
-      "market": "Hándicap",
-      "selection": "Boston Celtics -2",
-      "odds": 1.93,
-      "prob": 50.4,
-      "edge": 0,
-      "k": [
-       "spreads",
-       "Boston Celtics",
-       null,
-       -2.0
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 50% y el mejor precio que he visto es 1.93 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 76%, pero Winamax paga 1.19 (implica un 84%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Total de puntos",
-      "selection": "Más de 218,5",
-      "odds": 1.97,
-      "prob": 50.0,
+      "selection": "Más de 229,5",
+      "odds": 1.95,
+      "prob": 50.1,
       "edge": 0,
       "k": [
        "totals",
        "Over",
        null,
-       218.5
+       229.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 17 casas le dan un 50% y el mejor precio que he visto es 1.97 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.95 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Los Angeles Lakers -9,5",
+      "odds": 1.95,
+      "prob": 49.6,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Los Angeles Lakers",
+       null,
+       -9.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 13 casas le dan un 50% y el mejor precio que he visto es 1.95 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -449,27 +632,26 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Boston Celtics, con un 55% de probabilidad de ganar (Winamax paga 1.68).",
-     "Hándicap habitual: Boston Celtics -2,5 (18 casas).",
-     "El mercado espera unos 218,5 puntos en total (18 casas)."
+     "Favorito del mercado: Los Angeles Lakers, con un 76% de probabilidad de ganar (Winamax paga 1.19).",
+     "Hándicap habitual: Los Angeles Lakers -9,5 (13 casas).",
+     "El mercado espera unos 229,5 puntos en total (13 casas)."
     ],
     "inj": {
      "home": [
-      "Daniel Gafford (duda)",
-      "Caleb Martin (duda)",
-      "Tobi Lawal (baja)",
-      "Dereck Lively II (baja)"
+      "Yves Missi (duda)",
+      "Bennedict Mathurin (duda)",
+      "Trey Murphy III (duda)",
+      "Herbert Jones (duda)"
      ],
      "away": [
-      "Mitchell Robinson (baja)",
-      "Paul George (baja)"
+      "Matisse Thybulle (duda)"
      ]
     }
    },
    {
-    "id": "8d7d3f1801bfae92801ef12a01683623",
-    "time": "2026-12-01T01:10:00Z",
-    "note": "Bajas y dudas — Bucks: Kasparas Jakucionis (baja), Jaime Jaquez Jr. (duda), Myles Turner (baja). Spurs: Keldon Johnson (duda), Dylan Harper (baja), Victor Wembanyama (baja), Tobias Harris (baja). Sin apuestas de valor; estas son las más probables.",
+    "id": "4e780cd917acc3de4a557ee4e415de25",
+    "time": "2026-12-03T01:10:00Z",
+    "note": "Bajas y dudas — Bucks: Kasparas Jakucionis (baja), Jaime Jaquez Jr. (duda), Myles Turner (baja). Knicks: Josh Hart (baja), Jordan Clarkson (baja), Andre Drummond (baja). Sin apuestas de valor; estas son las más probables.",
     "home": {
      "name": "Milwaukee Bucks",
      "color": "#00471b",
@@ -477,59 +659,59 @@
      "logo": "https://cdn.nba.com/logos/nba/1610612749/global/L/logo.svg"
     },
     "away": {
-     "name": "San Antonio Spurs",
-     "color": "#8a9299",
-     "abbr": "SAS",
-     "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg"
+     "name": "New York Knicks",
+     "color": "#006bb6",
+     "abbr": "NYK",
+     "logo": "https://cdn.nba.com/logos/nba/1610612752/global/L/logo.svg"
     },
     "picks": [
      {
       "market": "Resultado",
-      "selection": "Gana San Antonio Spurs",
-      "odds": 1.23,
-      "prob": 75.7,
-      "edge": -5.6,
+      "selection": "Gana New York Knicks",
+      "odds": 1.25,
+      "prob": 72.3,
+      "edge": -7.7,
       "k": [
        "h2h",
-       "San Antonio Spurs",
+       "New York Knicks",
        null,
        null
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 76%, pero Winamax paga 1.23 (implica un 81%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 72%, pero Winamax paga 1.25 (implica un 80%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Total de puntos",
-      "selection": "Menos de 228,5",
-      "odds": 1.93,
+      "selection": "Menos de 220,5",
+      "odds": 1.86,
       "prob": 50.5,
       "edge": 0,
       "k": [
        "totals",
        "Under",
        null,
-       228.5
+       220.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 4 casas le dan un 51% y el mejor precio que he visto es 1.93 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 51% y el mejor precio que he visto es 1.86 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
       "market": "Hándicap",
-      "selection": "San Antonio Spurs -8,5",
-      "odds": 1.97,
+      "selection": "New York Knicks -8,5",
+      "odds": 1.93,
       "prob": 50.1,
       "edge": 0,
       "k": [
        "spreads",
-       "San Antonio Spurs",
+       "New York Knicks",
        null,
        -8.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 12 casas le dan un 50% y el mejor precio que he visto es 1.97 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.93 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -539,9 +721,9 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: San Antonio Spurs, con un 76% de probabilidad de ganar (Winamax paga 1.23).",
-     "Hándicap habitual: San Antonio Spurs -8,5 (16 casas).",
-     "El mercado espera unos 227,5 puntos en total (18 casas)."
+     "Favorito del mercado: New York Knicks, con un 72% de probabilidad de ganar (Winamax paga 1.25).",
+     "Hándicap habitual: New York Knicks -8,5 (11 casas).",
+     "El mercado espera unos 219,5 puntos en total (12 casas)."
     ],
     "inj": {
      "home": [
@@ -550,77 +732,76 @@
       "Myles Turner (baja)"
      ],
      "away": [
-      "Keldon Johnson (duda)",
-      "Dylan Harper (baja)",
-      "Victor Wembanyama (baja)",
-      "Tobias Harris (baja)"
+      "Josh Hart (baja)",
+      "Jordan Clarkson (baja)",
+      "Andre Drummond (baja)"
      ]
     }
    },
    {
-    "id": "6f9f1ab05990653e8c9b6dc806d9ecae",
-    "time": "2026-12-01T03:10:00Z",
-    "note": "Bajas y dudas — Kings: Zach LaVine (duda), Ben Simmons (baja). Pelicans: Bennedict Mathurin (baja), Herbert Jones (baja), Yves Missi (baja), Trey Murphy III (baja). Sin apuestas de valor; estas son las más probables.",
+    "id": "f25c768a00d5a173b1e5e22a7176427c",
+    "time": "2026-12-03T01:10:00Z",
+    "note": "Bajas y dudas — Spurs: Stephon Castle (baja), Julian Champagnie (duda), Tobias Harris (baja), Jayden Quaintance (baja). Raptors: Kawhi Leonard (baja), RJ Barrett (baja). Sin apuestas de valor; estas son las más probables.",
     "home": {
-     "name": "Sacramento Kings",
-     "color": "#5a2d81",
-     "abbr": "SAC",
-     "logo": "https://cdn.nba.com/logos/nba/1610612758/global/L/logo.svg"
+     "name": "San Antonio Spurs",
+     "color": "#8a9299",
+     "abbr": "SAS",
+     "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg"
     },
     "away": {
-     "name": "New Orleans Pelicans",
-     "color": "#85714d",
-     "abbr": "NOP",
-     "logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg"
+     "name": "Toronto Raptors",
+     "color": "#ce1141",
+     "abbr": "TOR",
+     "logo": "https://cdn.nba.com/logos/nba/1610612761/global/L/logo.svg"
     },
     "picks": [
      {
       "market": "Resultado",
-      "selection": "Gana New Orleans Pelicans",
-      "odds": 1.64,
-      "prob": 53.8,
-      "edge": -7.2,
+      "selection": "Gana Toronto Raptors",
+      "odds": 3.9,
+      "prob": 18.2,
+      "edge": -7.5,
       "k": [
        "h2h",
-       "New Orleans Pelicans",
+       "Toronto Raptors",
        null,
        null
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 54%, pero Winamax paga 1.64 (implica un 61%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 18%, pero Winamax paga 3.90 (implica un 26%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Total de puntos",
-      "selection": "Menos de 230,5",
-      "odds": 1.96,
-      "prob": 50.5,
+      "selection": "Menos de 217,5",
+      "odds": 1.91,
+      "prob": 51.1,
       "edge": 0,
       "k": [
        "totals",
        "Under",
        null,
-       230.5
+       217.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 5 casas le dan un 50% y el mejor precio que he visto es 1.96 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 51% y el mejor precio que he visto es 1.91 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
       "market": "Hándicap",
-      "selection": "New Orleans Pelicans -1,5",
-      "odds": 1.95,
-      "prob": 50.4,
+      "selection": "Toronto Raptors +12,5",
+      "odds": 1.92,
+      "prob": 50.3,
       "edge": 0,
       "k": [
        "spreads",
-       "New Orleans Pelicans",
+       "Toronto Raptors",
        null,
-       -1.5
+       12.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.95 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -630,25 +811,766 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: New Orleans Pelicans, con un 54% de probabilidad de ganar (Winamax paga 1.64).",
-     "Hándicap habitual: New Orleans Pelicans -1,5 (18 casas).",
-     "El mercado espera unos 229,5 puntos en total (18 casas)."
+     "Favorito del mercado: San Antonio Spurs, con un 82% de probabilidad de ganar (Winamax paga 1.11).",
+     "Hándicap habitual: San Antonio Spurs -12,5 (10 casas).",
+     "El mercado espera unos 216,5 puntos en total (12 casas)."
     ],
     "inj": {
      "home": [
-      "Zach LaVine (duda)",
-      "Ben Simmons (baja)"
+      "Stephon Castle (baja)",
+      "Julian Champagnie (duda)",
+      "Tobias Harris (baja)",
+      "Jayden Quaintance (baja)"
      ],
      "away": [
-      "Bennedict Mathurin (baja)",
-      "Herbert Jones (baja)",
-      "Yves Missi (baja)",
-      "Trey Murphy III (baja)"
+      "Kawhi Leonard (baja)",
+      "RJ Barrett (baja)"
+     ]
+    }
+   },
+   {
+    "id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+    "time": "2026-12-03T02:10:00Z",
+    "note": "Bajas y dudas — Suns: Mark Williams (baja). Kings: Zach LaVine (baja), Ben Simmons (baja). Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Phoenix Suns",
+     "color": "#e56020",
+     "abbr": "PHX",
+     "logo": "https://cdn.nba.com/logos/nba/1610612756/global/L/logo.svg"
+    },
+    "away": {
+     "name": "Sacramento Kings",
+     "color": "#5a2d81",
+     "abbr": "SAC",
+     "logo": "https://cdn.nba.com/logos/nba/1610612758/global/L/logo.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Phoenix Suns",
+      "odds": 1.15,
+      "prob": 78.0,
+      "edge": -8.9,
+      "k": [
+       "h2h",
+       "Phoenix Suns",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 78%, pero Winamax paga 1.15 (implica un 87%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Más de 225,5",
+      "odds": 1.93,
+      "prob": 50.2,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Over",
+       null,
+       225.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 13 casas le dan un 50% y el mejor precio que he visto es 1.93 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Phoenix Suns -10,5",
+      "odds": 1.98,
+      "prob": 49.5,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Phoenix Suns",
+       null,
+       -10.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.98 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Phoenix Suns, con un 78% de probabilidad de ganar (Winamax paga 1.15).",
+     "Hándicap habitual: Phoenix Suns -10,5 (11 casas).",
+     "El mercado espera unos 225,5 puntos en total (13 casas)."
+    ],
+    "inj": {
+     "home": [
+      "Mark Williams (baja)"
+     ],
+     "away": [
+      "Zach LaVine (baja)",
+      "Ben Simmons (baja)"
+     ]
+    }
+   },
+   {
+    "id": "5766d2e354a9bec31d848846edcf899e",
+    "time": "2026-12-03T03:40:00Z",
+    "note": "Bajas y dudas — Clippers: Yanic Konan Niederhauser (baja), Bradley Beal (baja), Jordan Miller (baja). Timberwolves: LaMelo Ball (baja), Jaylen Clark (baja), Donte DiVincenzo (baja), Anthony Edwards (baja). Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Los Angeles Clippers",
+     "color": "#c8102e",
+     "abbr": "LAC",
+     "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg"
+    },
+    "away": {
+     "name": "Minnesota Timberwolves",
+     "color": "#236192",
+     "abbr": "MIN",
+     "logo": "https://cdn.nba.com/logos/nba/1610612750/global/L/logo.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Minnesota Timberwolves",
+      "odds": 1.39,
+      "prob": 63.8,
+      "edge": -8.1,
+      "k": [
+       "h2h",
+       "Minnesota Timberwolves",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 64%, pero Winamax paga 1.39 (implica un 72%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 217,5",
+      "odds": 1.8,
+      "prob": 52.0,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       217.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 52% y el mejor precio que he visto es 1.80 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Minnesota Timberwolves -4,5",
+      "odds": 1.92,
+      "prob": 51.6,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Minnesota Timberwolves",
+       null,
+       -4.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 7 casas le dan un 52% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Minnesota Timberwolves, con un 64% de probabilidad de ganar (Winamax paga 1.39).",
+     "Hándicap habitual: Minnesota Timberwolves -4,5 (10 casas).",
+     "El mercado espera unos 216,5 puntos en total (10 casas)."
+    ],
+    "inj": {
+     "home": [
+      "Yanic Konan Niederhauser (baja)",
+      "Bradley Beal (baja)",
+      "Jordan Miller (baja)"
+     ],
+     "away": [
+      "LaMelo Ball (baja)",
+      "Jaylen Clark (baja)",
+      "Donte DiVincenzo (baja)",
+      "Anthony Edwards (baja)"
      ]
     }
    }
   ],
-  "euroleague": []
+  "euroleague": [
+   {
+    "id": "120fc94554e50c8a69e40fc70338d29d",
+    "time": "2026-12-03T17:30:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Anadolu Efes",
+     "color": "#1a3a8a",
+     "abbr": "ANA"
+    },
+    "away": {
+     "name": "Valencia Basket",
+     "color": "#f58220",
+     "abbr": "VAL"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Valencia Basket",
+      "odds": 1.56,
+      "prob": 56.1,
+      "edge": -8.0,
+      "k": [
+       "h2h",
+       "Valencia Basket",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 56%, pero Winamax paga 1.56 (implica un 64%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 180,5",
+      "odds": 1.89,
+      "prob": 50.3,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       180.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.89 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Valencia Basket -2,5",
+      "odds": 1.93,
+      "prob": 49.8,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Valencia Basket",
+       null,
+       -2.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.93 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Valencia Basket, con un 56% de probabilidad de ganar (Winamax paga 1.56).",
+     "Hándicap habitual: Valencia Basket -2,5 (10 casas).",
+     "El mercado espera unos 180,5 puntos en total (11 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "00b8c7596dd7b18c072df1738fde833d",
+    "time": "2026-12-03T17:45:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Fenerbahce SK",
+     "color": "#ffd400",
+     "abbr": "FEN"
+    },
+    "away": {
+     "name": "KK Crvena zvezda",
+     "color": "#d4161c",
+     "abbr": "CRV"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Fenerbahce SK",
+      "odds": 1.23,
+      "prob": 72.2,
+      "edge": -9.1,
+      "k": [
+       "h2h",
+       "Fenerbahce SK",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 72%, pero Winamax paga 1.23 (implica un 81%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 162,5",
+      "odds": 1.86,
+      "prob": 50.8,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       162.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 8 casas le dan un 51% y el mejor precio que he visto es 1.86 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Fenerbahce SK -7,5",
+      "odds": 1.95,
+      "prob": 49.5,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Fenerbahce SK",
+       null,
+       -7.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.95 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Fenerbahce SK, con un 72% de probabilidad de ganar (Winamax paga 1.23).",
+     "Hándicap habitual: Fenerbahce SK -7,5 (11 casas).",
+     "El mercado espera unos 162,5 puntos en total (11 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "cf4c707a81b0eb33eadb7432a6dea13c",
+    "time": "2026-12-03T18:45:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Hapoel Tel Aviv",
+     "color": "#d4161c",
+     "abbr": "HAP"
+    },
+    "away": {
+     "name": "Pallacanestro Olimpia Milano",
+     "color": "#d4161c",
+     "abbr": "PAL"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Hapoel Tel Aviv",
+      "odds": 1.3,
+      "prob": 69.6,
+      "edge": -7.3,
+      "k": [
+       "h2h",
+       "Hapoel Tel Aviv",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 70%, pero Winamax paga 1.30 (implica un 77%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Hapoel Tel Aviv -6,5",
+      "odds": 1.87,
+      "prob": 51.1,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Hapoel Tel Aviv",
+       null,
+       -6.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 51% y el mejor precio que he visto es 1.87 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 175,5",
+      "odds": 1.92,
+      "prob": 50.4,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       175.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Hapoel Tel Aviv, con un 70% de probabilidad de ganar (Winamax paga 1.30).",
+     "Hándicap habitual: Hapoel Tel Aviv -7,5 (11 casas).",
+     "El mercado espera unos 175,5 puntos en total (11 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "d896b28c29cd81f60519041d67cd1361",
+    "time": "2026-12-03T19:00:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "FC Bayern München",
+     "color": "#c8102e",
+     "abbr": "BAY"
+    },
+    "away": {
+     "name": "Paris Basketball",
+     "color": "#3a7bd5",
+     "abbr": "PAR"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana FC Bayern München",
+      "odds": 1.66,
+      "prob": 52.8,
+      "edge": -7.4,
+      "k": [
+       "h2h",
+       "FC Bayern München",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 53%, pero Winamax paga 1.66 (implica un 60%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 185,5",
+      "odds": 1.88,
+      "prob": 50.5,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       185.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.88 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "FC Bayern München -1,5",
+      "odds": 1.92,
+      "prob": 50.1,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "FC Bayern München",
+       null,
+       -1.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: FC Bayern München, con un 53% de probabilidad de ganar (Winamax paga 1.66).",
+     "Hándicap habitual: FC Bayern München -1,5 (11 casas).",
+     "El mercado espera unos 185,5 puntos en total (10 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "9fdd609365f95acc1e8ef70d8826f910",
+    "time": "2026-12-03T19:45:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Real Madrid",
+     "color": "#e9e9f2",
+     "abbr": "MAD",
+     "logo": "https://logotyp.us/file/real-madrid.svg"
+    },
+    "away": {
+     "name": "FC Barcelona Bàsquet",
+     "color": "#a50044",
+     "abbr": "BAR",
+     "logo": "https://logotyp.us/file/fc-barcelona.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Real Madrid",
+      "odds": 1.23,
+      "prob": 72.0,
+      "edge": -9.3,
+      "k": [
+       "h2h",
+       "Real Madrid",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 72%, pero Winamax paga 1.23 (implica un 81%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Real Madrid -7,5",
+      "odds": 1.88,
+      "prob": 50.8,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Real Madrid",
+       null,
+       -7.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 7 casas le dan un 51% y el mejor precio que he visto es 1.88 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 183,5",
+      "odds": 1.88,
+      "prob": 50.4,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       183.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 8 casas le dan un 50% y el mejor precio que he visto es 1.88 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Real Madrid, con un 72% de probabilidad de ganar (Winamax paga 1.23).",
+     "Hándicap habitual: Real Madrid -7,5 (9 casas).",
+     "El mercado espera unos 183,5 puntos en total (10 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "1541d25fb5afda8a9ce685cb59af2ac6",
+    "time": "2026-12-03T20:00:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Virtus Segafredo Bologna",
+     "color": "#3a3a3a",
+     "abbr": "VIR"
+    },
+    "away": {
+     "name": "KK Partizan NIS",
+     "color": "#3a3a3a",
+     "abbr": "PAR"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Virtus Segafredo Bologna",
+      "odds": 1.58,
+      "prob": 56.2,
+      "edge": -7.1,
+      "k": [
+       "h2h",
+       "Virtus Segafredo Bologna",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 56%, pero Winamax paga 1.58 (implica un 63%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Más de 167,5",
+      "odds": 1.91,
+      "prob": 50.2,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Over",
+       null,
+       167.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.91 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Virtus Segafredo Bologna -2,5",
+      "odds": 1.91,
+      "prob": 50.0,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Virtus Segafredo Bologna",
+       null,
+       -2.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.91 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Virtus Segafredo Bologna, con un 56% de probabilidad de ganar (Winamax paga 1.58).",
+     "Hándicap habitual: Virtus Segafredo Bologna -2,5 (11 casas).",
+     "El mercado espera unos 167,5 puntos en total (11 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "7a79498f7d917143e130d512d0521bbe",
+    "time": "2026-12-03T20:00:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Saski Baskonia",
+     "color": "#c8102e",
+     "abbr": "SAS"
+    },
+    "away": {
+     "name": "Maccabi Tel Aviv",
+     "color": "#ffd400",
+     "abbr": "MAC"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Saski Baskonia",
+      "odds": 1.72,
+      "prob": 50.9,
+      "edge": -7.3,
+      "k": [
+       "h2h",
+       "Saski Baskonia",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 51%, pero Winamax paga 1.72 (implica un 58%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Saski Baskonia +0",
+      "odds": 1.85,
+      "prob": 50.7,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Saski Baskonia",
+       null,
+       0.0
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 51% y el mejor precio que he visto es 1.85 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 175,5",
+      "odds": 1.92,
+      "prob": 50.1,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       175.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Saski Baskonia, con un 51% de probabilidad de ganar (Winamax paga 1.72).",
+     "Hándicap habitual: Saski Baskonia -1 (11 casas).",
+     "El mercado espera unos 175,5 puntos en total (11 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   }
+  ]
  },
  "log": []
 }
