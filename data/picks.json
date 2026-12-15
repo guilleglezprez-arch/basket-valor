@@ -5,44 +5,44 @@
  "min_prob": 50.0,
  "log_edge": 5.0,
  "log_prob": 55.0,
- "updated": "2026-12-13T23:27:44.585750+00:00",
+ "updated": "2026-12-15T04:25:36.081424+00:00",
  "diag": {
   "nba": {
-   "partidos": 3,
-   "con_cuotas": 3,
-   "con_winamax": 3
+   "partidos": 2,
+   "con_cuotas": 2,
+   "con_winamax": 2
   },
   "euroleague": {
-   "partidos": 7,
-   "con_cuotas": 7,
-   "con_winamax": 7
+   "partidos": 10,
+   "con_cuotas": 10,
+   "con_winamax": 10
   }
  },
  "leagues": {
   "nba": [
    {
-    "id": "ad23131e87eabaccf5cc629e9f93d8e3",
-    "time": "2026-12-14T00:10:00Z",
-    "note": "Bajas y dudas — Spurs: De'Aaron Fox (baja), Dylan Harper (duda), Victor Wembanyama (duda), Tobias Harris (baja). Clippers: Yanic Konan Niederhauser (baja), Bradley Beal (baja), Jordan Miller (baja). Sin apuestas de valor; estas son las más probables.",
+    "id": "e57194a2289b9f9bbc6466242a468a0b",
+    "time": "2026-12-16T01:11:00Z",
+    "note": "Bajas y dudas — Cavaliers: Nae'Qwan Tomlin (baja). Spurs: Dylan Harper (duda), Luke Kornet (baja), Jayden Quaintance (baja), De'Aaron Fox (baja). Sin apuestas de valor; estas son las más probables.",
     "home": {
+     "name": "Cleveland Cavaliers",
+     "color": "#860038",
+     "abbr": "CLE",
+     "logo": "https://cdn.nba.com/logos/nba/1610612739/global/L/logo.svg"
+    },
+    "away": {
      "name": "San Antonio Spurs",
      "color": "#8a9299",
      "abbr": "SAS",
      "logo": "https://cdn.nba.com/logos/nba/1610612759/global/L/logo.svg"
     },
-    "away": {
-     "name": "Los Angeles Clippers",
-     "color": "#c8102e",
-     "abbr": "LAC",
-     "logo": "https://cdn.nba.com/logos/nba/1610612746/global/L/logo.svg"
-    },
     "picks": [
      {
       "market": "Resultado",
       "selection": "Gana San Antonio Spurs",
-      "odds": 1.22,
-      "prob": 76.5,
-      "edge": -5.5,
+      "odds": 1.42,
+      "prob": 63.3,
+      "edge": -7.1,
       "k": [
        "h2h",
        "San Antonio Spurs",
@@ -51,218 +51,39 @@
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 76%, pero Winamax paga 1.22 (implica un 82%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
-     },
-     {
-      "market": "Puntos de jugador",
-      "selection": "Brook Lopez más de 9,5",
-      "odds": 1.83,
-      "prob": 52.1,
-      "edge": 0,
-      "k": [
-       "player_points",
-       "Over",
-       "Brook Lopez",
-       9.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 52% y el mejor precio que he visto es 1.83 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
-     },
-     {
-      "market": "Puntos de jugador",
-      "selection": "Darius Garland más de 18,5",
-      "odds": 1.86,
-      "prob": 51.7,
-      "edge": 0,
-      "k": [
-       "player_points",
-       "Over",
-       "Darius Garland",
-       18.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 52% y el mejor precio que he visto es 1.86 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
-     }
-    ],
-    "verdict": {
-     "level": "pass",
-     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
-    },
-    "summary": [
-     "Favorito del mercado: San Antonio Spurs, con un 76% de probabilidad de ganar (Winamax paga 1.22).",
-     "Hándicap habitual: San Antonio Spurs -9,5 (15 casas).",
-     "El mercado espera unos 219,5 puntos en total (17 casas)."
-    ],
-    "inj": {
-     "home": [
-      "De'Aaron Fox (baja)",
-      "Dylan Harper (duda)",
-      "Victor Wembanyama (duda)",
-      "Tobias Harris (baja)"
-     ],
-     "away": [
-      "Yanic Konan Niederhauser (baja)",
-      "Bradley Beal (baja)",
-      "Jordan Miller (baja)"
-     ]
-    }
-   },
-   {
-    "id": "06790e6c20f16ac2be8cda9f8a0f53a5",
-    "time": "2026-12-14T02:10:00Z",
-    "note": "Bajas y dudas — Kings: Keegan Murray (baja), Ben Simmons (baja). Pelicans: Karlo Matkovic (baja), Bennedict Mathurin (baja). Sin apuestas de valor; estas son las más probables.",
-    "home": {
-     "name": "Sacramento Kings",
-     "color": "#5a2d81",
-     "abbr": "SAC",
-     "logo": "https://cdn.nba.com/logos/nba/1610612758/global/L/logo.svg"
-    },
-    "away": {
-     "name": "New Orleans Pelicans",
-     "color": "#85714d",
-     "abbr": "NOP",
-     "logo": "https://cdn.nba.com/logos/nba/1610612740/global/L/logo.svg"
-    },
-    "picks": [
-     {
-      "market": "Resultado",
-      "selection": "Gana New Orleans Pelicans",
-      "odds": 1.49,
-      "prob": 62.6,
-      "edge": -4.5,
-      "k": [
-       "h2h",
-       "New Orleans Pelicans",
-       null,
-       null
-      ],
-      "rec": true,
-      "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 63%, pero Winamax paga 1.49 (implica un 67%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
-     },
-     {
-      "market": "Puntos de jugador",
-      "selection": "Derik Queen menos de 10,5",
-      "odds": 1.76,
-      "prob": 53.3,
-      "edge": 0,
-      "k": [
-       "player_points",
-       "Under",
-       "Derik Queen",
-       10.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 53% y el mejor precio que he visto es 1.76 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
-     },
-     {
-      "market": "Puntos de jugador",
-      "selection": "Zach LaVine más de 14,5",
-      "odds": 1.79,
-      "prob": 52.7,
-      "edge": 0,
-      "k": [
-       "player_points",
-       "Over",
-       "Zach LaVine",
-       14.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 53% y el mejor precio que he visto es 1.79 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
-     }
-    ],
-    "verdict": {
-     "level": "pass",
-     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
-    },
-    "summary": [
-     "Favorito del mercado: New Orleans Pelicans, con un 63% de probabilidad de ganar (Winamax paga 1.49).",
-     "Hándicap habitual: New Orleans Pelicans -4,5 (18 casas).",
-     "El mercado espera unos 230,5 puntos en total (18 casas)."
-    ],
-    "inj": {
-     "home": [
-      "Keegan Murray (baja)",
-      "Ben Simmons (baja)"
-     ],
-     "away": [
-      "Karlo Matkovic (baja)",
-      "Bennedict Mathurin (baja)"
-     ]
-    }
-   },
-   {
-    "id": "8c46b2e825f00219fbdec92b9216d252",
-    "time": "2026-12-15T00:10:00Z",
-    "note": "Bajas y dudas — Magic: Franz Wagner (baja), Izaiyah Nelson (baja), Noah Penda (baja), Jonathan Isaac (baja). 76ers: Dominick Barlow (duda), Jaylen Brown (baja), Dean Wade (baja), Ariel Hukporti (baja). Sin apuestas de valor; estas son las más probables.",
-    "home": {
-     "name": "Orlando Magic",
-     "color": "#0077c0",
-     "abbr": "ORL",
-     "logo": "https://cdn.nba.com/logos/nba/1610612753/global/L/logo.svg"
-    },
-    "away": {
-     "name": "Philadelphia 76ers",
-     "color": "#006bb6",
-     "abbr": "PHI",
-     "logo": "https://cdn.nba.com/logos/nba/1610612755/global/L/logo.svg"
-    },
-    "picks": [
-     {
-      "market": "Resultado",
-      "selection": "Gana Philadelphia 76ers",
-      "odds": 1.54,
-      "prob": 56.0,
-      "edge": -8.9,
-      "k": [
-       "h2h",
-       "Philadelphia 76ers",
-       null,
-       null
-      ],
-      "rec": true,
-      "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 56%, pero Winamax paga 1.54 (implica un 65%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
-     },
-     {
-      "market": "Total de puntos",
-      "selection": "Más de 209,5",
-      "odds": 1.91,
-      "prob": 50.5,
-      "edge": 0,
-      "k": [
-       "totals",
-       "Over",
-       null,
-       209.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 4 casas le dan un 50% y el mejor precio que he visto es 1.91 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 63%, pero Winamax paga 1.42 (implica un 70%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Hándicap",
-      "selection": "Philadelphia 76ers -2,5",
+      "selection": "San Antonio Spurs -4,5",
+      "odds": 1.92,
+      "prob": 50.6,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "San Antonio Spurs",
+       null,
+       -4.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 14 casas le dan un 51% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 226,5",
       "odds": 1.93,
       "prob": 50.1,
       "edge": 0,
       "k": [
-       "spreads",
-       "Philadelphia 76ers",
+       "totals",
+       "Under",
        null,
-       -2.5
+       226.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 6 casas le dan un 50% y el mejor precio que he visto es 1.93 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.93 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -272,22 +93,108 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Philadelphia 76ers, con un 56% de probabilidad de ganar (Winamax paga 1.54).",
-     "Hándicap habitual: Philadelphia 76ers -2,5 (7 casas).",
-     "El mercado espera unos 209,5 puntos en total (5 casas)."
+     "Favorito del mercado: San Antonio Spurs, con un 63% de probabilidad de ganar (Winamax paga 1.42).",
+     "Hándicap habitual: San Antonio Spurs -4,5 (15 casas).",
+     "El mercado espera unos 226,5 puntos en total (17 casas)."
     ],
     "inj": {
      "home": [
-      "Franz Wagner (baja)",
-      "Izaiyah Nelson (baja)",
-      "Noah Penda (baja)",
-      "Jonathan Isaac (baja)"
+      "Nae'Qwan Tomlin (baja)"
      ],
      "away": [
-      "Dominick Barlow (duda)",
-      "Jaylen Brown (baja)",
-      "Dean Wade (baja)",
-      "Ariel Hukporti (baja)"
+      "Dylan Harper (duda)",
+      "Luke Kornet (baja)",
+      "Jayden Quaintance (baja)",
+      "De'Aaron Fox (baja)"
+     ]
+    }
+   },
+   {
+    "id": "bade1318616ed803656414ff90a37fb5",
+    "time": "2026-12-16T04:10:00Z",
+    "note": "Bajas y dudas — Blazers: Jrue Holiday (baja), Damian Lillard (baja), Toumani Camara (duda), Vit Krejci (baja). Nuggets: Spencer Jones (baja). Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Portland Trail Blazers",
+     "color": "#e03a3e",
+     "abbr": "POR",
+     "logo": "https://cdn.nba.com/logos/nba/1610612757/global/L/logo.svg"
+    },
+    "away": {
+     "name": "Denver Nuggets",
+     "color": "#fec524",
+     "abbr": "DEN",
+     "logo": "https://cdn.nba.com/logos/nba/1610612743/global/L/logo.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Denver Nuggets",
+      "odds": 1.66,
+      "prob": 52.7,
+      "edge": -7.5,
+      "k": [
+       "h2h",
+       "Denver Nuggets",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 53%, pero Winamax paga 1.66 (implica un 60%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Denver Nuggets -1",
+      "odds": 1.91,
+      "prob": 50.4,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Denver Nuggets",
+       null,
+       -1.0
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 50% y el mejor precio que he visto es 1.91 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 230,5",
+      "odds": 1.94,
+      "prob": 50.1,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       230.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 12 casas le dan un 50% y el mejor precio que he visto es 1.94 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Denver Nuggets, con un 53% de probabilidad de ganar (Winamax paga 1.66).",
+     "Hándicap habitual: Denver Nuggets -1,5 (14 casas).",
+     "El mercado espera unos 230,5 puntos en total (16 casas)."
+    ],
+    "inj": {
+     "home": [
+      "Jrue Holiday (baja)",
+      "Damian Lillard (baja)",
+      "Toumani Camara (duda)",
+      "Vit Krejci (baja)"
+     ],
+     "away": [
+      "Spencer Jones (baja)"
      ]
     }
    }
@@ -310,51 +217,51 @@
     "picks": [
      {
       "market": "Resultado",
-      "selection": "Gana Žalgiris",
-      "odds": 1.52,
-      "prob": 58.4,
-      "edge": -7.4,
+      "selection": "Gana Maccabi Tel Aviv",
+      "odds": 1.74,
+      "prob": 50.0,
+      "edge": -7.5,
       "k": [
        "h2h",
-       "Žalgiris",
+       "Maccabi Tel Aviv",
        null,
        null
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 58%, pero Winamax paga 1.52 (implica un 66%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 50%, pero Winamax paga 1.74 (implica un 57%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Hándicap",
-      "selection": "Žalgiris -2,5",
-      "odds": 1.87,
-      "prob": 51.3,
+      "selection": "Maccabi Tel Aviv +1,5",
+      "odds": 1.8,
+      "prob": 52.2,
       "edge": 0,
       "k": [
        "spreads",
-       "Žalgiris",
+       "Maccabi Tel Aviv",
        null,
-       -2.5
+       1.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 9 casas le dan un 51% y el mejor precio que he visto es 1.87 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 6 casas le dan un 52% y el mejor precio que he visto es 1.80 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
       "market": "Total de puntos",
-      "selection": "Menos de 179,5",
-      "odds": 1.87,
-      "prob": 51.0,
+      "selection": "Más de 177",
+      "odds": 1.9,
+      "prob": 50.3,
       "edge": 0,
       "k": [
        "totals",
-       "Under",
+       "Over",
        null,
-       179.5
+       177.0
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 51% y el mejor precio que he visto es 1.87 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 50% y el mejor precio que he visto es 1.90 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -364,9 +271,9 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Žalgiris, con un 58% de probabilidad de ganar (Winamax paga 1.52).",
-     "Hándicap habitual: Žalgiris -2,5 (11 casas).",
-     "El mercado espera unos 178,5 puntos en total (10 casas)."
+     "Favorito del mercado: Žalgiris, con un 50% de probabilidad de ganar (Winamax paga 1.74).",
+     "Hándicap habitual: Žalgiris -1 (14 casas).",
+     "El mercado espera unos 177,5 puntos en total (15 casas)."
     ],
     "inj": {
      "home": [],
@@ -391,9 +298,9 @@
      {
       "market": "Resultado",
       "selection": "Gana Anadolu Efes",
-      "odds": 1.39,
-      "prob": 63.7,
-      "edge": -8.3,
+      "odds": 1.54,
+      "prob": 57.3,
+      "edge": -7.6,
       "k": [
        "h2h",
        "Anadolu Efes",
@@ -402,28 +309,28 @@
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 64%, pero Winamax paga 1.39 (implica un 72%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 57%, pero Winamax paga 1.54 (implica un 65%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Total de puntos",
-      "selection": "Más de 171,5",
+      "selection": "Menos de 164,5",
       "odds": 1.87,
-      "prob": 51.0,
+      "prob": 51.1,
       "edge": 0,
       "k": [
        "totals",
-       "Over",
+       "Under",
        null,
-       171.5
+       164.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 51% y el mejor precio que he visto es 1.87 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 9 casas le dan un 51% y el mejor precio que he visto es 1.87 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
       "market": "Hándicap",
-      "selection": "Anadolu Efes -4,5",
+      "selection": "Anadolu Efes -2,5",
       "odds": 1.89,
       "prob": 50.5,
       "edge": 0,
@@ -431,10 +338,10 @@
        "spreads",
        "Anadolu Efes",
        null,
-       -4.5
+       -2.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 51% y el mejor precio que he visto es 1.89 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.89 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -444,9 +351,9 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Anadolu Efes, con un 64% de probabilidad de ganar (Winamax paga 1.39).",
-     "Hándicap habitual: Anadolu Efes -4,5 (11 casas).",
-     "El mercado espera unos 172,5 puntos en total (10 casas)."
+     "Favorito del mercado: Anadolu Efes, con un 57% de probabilidad de ganar (Winamax paga 1.54).",
+     "Hándicap habitual: Anadolu Efes -2,5 (15 casas).",
+     "El mercado espera unos 164,5 puntos en total (13 casas)."
     ],
     "inj": {
      "home": [],
@@ -471,9 +378,9 @@
      {
       "market": "Resultado",
       "selection": "Gana Fenerbahce SK",
-      "odds": 1.31,
-      "prob": 67.3,
-      "edge": -9.1,
+      "odds": 1.24,
+      "prob": 72.7,
+      "edge": -8.0,
       "k": [
        "h2h",
        "Fenerbahce SK",
@@ -482,39 +389,39 @@
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 67%, pero Winamax paga 1.31 (implica un 76%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 73%, pero Winamax paga 1.24 (implica un 81%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Total de puntos",
-      "selection": "Más de 168,5",
-      "odds": 1.92,
-      "prob": 50.1,
+      "selection": "Más de 169,5",
+      "odds": 1.91,
+      "prob": 50.4,
       "edge": 0,
       "k": [
        "totals",
        "Over",
        null,
-       168.5
+       169.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.91 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
       "market": "Hándicap",
-      "selection": "Fenerbahce SK -6,5",
-      "odds": 1.96,
-      "prob": 48.6,
+      "selection": "Fenerbahce SK -7,5",
+      "odds": 1.92,
+      "prob": 50.2,
       "edge": 0,
       "k": [
        "spreads",
        "Fenerbahce SK",
        null,
-       -6.5
+       -7.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 49% y el mejor precio que he visto es 1.96 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 14 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -524,9 +431,9 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Fenerbahce SK, con un 67% de probabilidad de ganar (Winamax paga 1.31).",
-     "Hándicap habitual: Fenerbahce SK -6,5 (11 casas).",
-     "El mercado espera unos 168,5 puntos en total (10 casas)."
+     "Favorito del mercado: Fenerbahce SK, con un 73% de probabilidad de ganar (Winamax paga 1.24).",
+     "Hándicap habitual: Fenerbahce SK -7,5 (15 casas).",
+     "El mercado espera unos 169,5 puntos en total (15 casas)."
     ],
     "inj": {
      "home": [],
@@ -551,9 +458,9 @@
      {
       "market": "Resultado",
       "selection": "Gana Virtus Segafredo Bologna",
-      "odds": 1.33,
-      "prob": 67.4,
-      "edge": -7.8,
+      "odds": 1.18,
+      "prob": 75.9,
+      "edge": -8.8,
       "k": [
        "h2h",
        "Virtus Segafredo Bologna",
@@ -562,39 +469,39 @@
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 67%, pero Winamax paga 1.33 (implica un 75%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 76%, pero Winamax paga 1.18 (implica un 85%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Total de puntos",
-      "selection": "Más de 176,5",
-      "odds": 1.87,
-      "prob": 50.4,
+      "selection": "Menos de 184,5",
+      "odds": 1.86,
+      "prob": 50.9,
       "edge": 0,
       "k": [
        "totals",
-       "Over",
+       "Under",
        null,
-       176.5
+       184.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 50% y el mejor precio que he visto es 1.87 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 4 casas le dan un 51% y el mejor precio que he visto es 1.86 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
       "market": "Hándicap",
-      "selection": "Virtus Segafredo Bologna -5,5",
+      "selection": "Virtus Segafredo Bologna -8,5",
       "odds": 1.92,
-      "prob": 50.0,
+      "prob": 50.2,
       "edge": 0,
       "k": [
        "spreads",
        "Virtus Segafredo Bologna",
        null,
-       -5.5
+       -8.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 12 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -604,9 +511,9 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Virtus Segafredo Bologna, con un 67% de probabilidad de ganar (Winamax paga 1.33).",
-     "Hándicap habitual: Virtus Segafredo Bologna -5,5 (11 casas).",
-     "El mercado espera unos 177,5 puntos en total (10 casas)."
+     "Favorito del mercado: Virtus Segafredo Bologna, con un 76% de probabilidad de ganar (Winamax paga 1.18).",
+     "Hándicap habitual: Virtus Segafredo Bologna -8,5 (12 casas).",
+     "El mercado espera unos 184 puntos en total (12 casas)."
     ],
     "inj": {
      "home": [],
@@ -631,9 +538,9 @@
      {
       "market": "Resultado",
       "selection": "Gana Valencia Basket",
-      "odds": 1.49,
-      "prob": 60.1,
-      "edge": -7.0,
+      "odds": 1.5,
+      "prob": 59.4,
+      "edge": -7.3,
       "k": [
        "h2h",
        "Valencia Basket",
@@ -642,39 +549,39 @@
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 60%, pero Winamax paga 1.49 (implica un 67%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 59%, pero Winamax paga 1.50 (implica un 67%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Total de puntos",
-      "selection": "Menos de 184,5",
-      "odds": 1.87,
-      "prob": 50.6,
+      "selection": "Menos de 181,5",
+      "odds": 1.89,
+      "prob": 50.7,
       "edge": 0,
       "k": [
        "totals",
        "Under",
        null,
-       184.5
+       181.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 7 casas le dan un 51% y el mejor precio que he visto es 1.87 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 12 casas le dan un 51% y el mejor precio que he visto es 1.89 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
       "market": "Hándicap",
-      "selection": "Valencia Basket -3,5",
-      "odds": 1.89,
-      "prob": 50.0,
+      "selection": "Valencia Basket -3",
+      "odds": 1.9,
+      "prob": 50.6,
       "edge": 0,
       "k": [
        "spreads",
        "Valencia Basket",
        null,
-       -3.5
+       -3.0
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.89 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 51% y el mejor precio que he visto es 1.90 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -684,9 +591,9 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Valencia Basket, con un 60% de probabilidad de ganar (Winamax paga 1.49).",
-     "Hándicap habitual: Valencia Basket -3,5 (11 casas).",
-     "El mercado espera unos 184,5 puntos en total (10 casas)."
+     "Favorito del mercado: Valencia Basket, con un 59% de probabilidad de ganar (Winamax paga 1.50).",
+     "Hándicap habitual: Valencia Basket -3,5 (15 casas).",
+     "El mercado espera unos 181,5 puntos en total (15 casas)."
     ],
     "inj": {
      "home": [],
@@ -712,9 +619,9 @@
      {
       "market": "Resultado",
       "selection": "Gana FC Bayern München",
-      "odds": 4.4,
-      "prob": 18.2,
-      "edge": -4.5,
+      "odds": 5.3,
+      "prob": 12.5,
+      "edge": -6.3,
       "k": [
        "h2h",
        "FC Bayern München",
@@ -723,39 +630,39 @@
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 18%, pero Winamax paga 4.40 (implica un 23%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
-     },
-     {
-      "market": "Total de puntos",
-      "selection": "Menos de 181,5",
-      "odds": 1.85,
-      "prob": 51.1,
-      "edge": 0,
-      "k": [
-       "totals",
-       "Under",
-       null,
-       181.5
-      ],
-      "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 51% y el mejor precio que he visto es 1.85 en otra casa. No sé si en Winamax habrá ventaja.",
-      "rec": true,
-      "v": "pass"
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 12%, pero Winamax paga 5.30 (implica un 19%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Hándicap",
-      "selection": "FC Bayern München +13,5",
-      "odds": 1.86,
-      "prob": 50.7,
+      "selection": "FC Bayern München +15,5",
+      "odds": 1.83,
+      "prob": 51.5,
       "edge": 0,
       "k": [
        "spreads",
        "FC Bayern München",
        null,
-       13.5
+       15.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 51% y el mejor precio que he visto es 1.86 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 52% y el mejor precio que he visto es 1.83 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Más de 184,5",
+      "odds": 1.83,
+      "prob": 51.4,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Over",
+       null,
+       184.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 4 casas le dan un 51% y el mejor precio que he visto es 1.83 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -765,9 +672,9 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Real Madrid, con un 82% de probabilidad de ganar (Winamax paga 1.09).",
-     "Hándicap habitual: Real Madrid -12,5 (9 casas).",
-     "El mercado espera unos 180,5 puntos en total (10 casas)."
+     "Favorito del mercado: Real Madrid, con un 87% de probabilidad de ganar (Winamax paga 1.05).",
+     "Hándicap habitual: Real Madrid -14,5 (13 casas).",
+     "El mercado espera unos 185 puntos en total (14 casas)."
     ],
     "inj": {
      "home": [],
@@ -793,9 +700,9 @@
      {
       "market": "Resultado",
       "selection": "Gana Olympiacos",
-      "odds": 1.64,
-      "prob": 54.1,
-      "edge": -6.9,
+      "odds": 1.68,
+      "prob": 52.9,
+      "edge": -6.7,
       "k": [
        "h2h",
        "Olympiacos",
@@ -804,30 +711,30 @@
       ],
       "rec": true,
       "v": "pass",
-      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 54%, pero Winamax paga 1.64 (implica un 61%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 53%, pero Winamax paga 1.68 (implica un 60%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
      },
      {
       "market": "Total de puntos",
-      "selection": "Más de 175,5",
-      "odds": 1.89,
-      "prob": 50.5,
+      "selection": "Menos de 175,5",
+      "odds": 1.92,
+      "prob": 50.2,
       "edge": 0,
       "k": [
        "totals",
-       "Over",
+       "Under",
        null,
        175.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.89 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 13 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      },
      {
       "market": "Hándicap",
       "selection": "Olympiacos -1,5",
-      "odds": 1.89,
-      "prob": 50.4,
+      "odds": 1.92,
+      "prob": 50.0,
       "edge": 0,
       "k": [
        "spreads",
@@ -836,7 +743,7 @@
        -1.5
       ],
       "ref": true,
-      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 11 casas le dan un 50% y el mejor precio que he visto es 1.89 en otra casa. No sé si en Winamax habrá ventaja.",
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 14 casas le dan un 50% y el mejor precio que he visto es 1.92 en otra casa. No sé si en Winamax habrá ventaja.",
       "rec": true,
       "v": "pass"
      }
@@ -846,9 +753,251 @@
      "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
     },
     "summary": [
-     "Favorito del mercado: Olympiacos, con un 54% de probabilidad de ganar (Winamax paga 1.64).",
-     "Hándicap habitual: Olympiacos -1,5 (11 casas).",
-     "El mercado espera unos 175,5 puntos en total (10 casas)."
+     "Favorito del mercado: Olympiacos, con un 53% de probabilidad de ganar (Winamax paga 1.68).",
+     "Hándicap habitual: Olympiacos -1,5 (15 casas).",
+     "El mercado espera unos 175,5 puntos en total (15 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "61ab2a53e8386c37837505912b9e93c7",
+    "time": "2026-12-16T17:00:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Beşiktaş J.K.",
+     "color": "#4184d6",
+     "abbr": "BEŞ"
+    },
+    "away": {
+     "name": "Pallacanestro Olimpia Milano",
+     "color": "#d4161c",
+     "abbr": "PAL"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Beşiktaş J.K.",
+      "odds": 1.54,
+      "prob": 57.5,
+      "edge": -7.4,
+      "k": [
+       "h2h",
+       "Beşiktaş J.K.",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 58%, pero Winamax paga 1.54 (implica un 65%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Más de 170,5",
+      "odds": 1.87,
+      "prob": 51.1,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Over",
+       null,
+       170.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 6 casas le dan un 51% y el mejor precio que he visto es 1.87 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Beşiktaş J.K. -2,5",
+      "odds": 1.94,
+      "prob": 50.4,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Beşiktaş J.K.",
+       null,
+       -2.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 8 casas le dan un 50% y el mejor precio que he visto es 1.94 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Beşiktaş J.K., con un 58% de probabilidad de ganar (Winamax paga 1.54).",
+     "Hándicap habitual: Beşiktaş J.K. -2,5 (11 casas).",
+     "El mercado espera unos 170,5 puntos en total (11 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "33e06f5997a77506beb316306407b9dc",
+    "time": "2026-12-16T19:15:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Panathinaikos",
+     "color": "#0b8a42",
+     "abbr": "PAN",
+     "logo": "https://logotyp.us/file/panathinaikos-bc.svg"
+    },
+    "away": {
+     "name": "KK Crvena zvezda",
+     "color": "#d4161c",
+     "abbr": "CRV"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana Panathinaikos",
+      "odds": 1.19,
+      "prob": 74.9,
+      "edge": -9.1,
+      "k": [
+       "h2h",
+       "Panathinaikos",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 75%, pero Winamax paga 1.19 (implica un 84%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Hándicap",
+      "selection": "Panathinaikos -7,5",
+      "odds": 1.85,
+      "prob": 51.1,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "Panathinaikos",
+       null,
+       -7.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 51% y el mejor precio que he visto es 1.85 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Más de 167,5",
+      "odds": 1.88,
+      "prob": 50.5,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Over",
+       null,
+       167.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 2 casas le dan un 50% y el mejor precio que he visto es 1.88 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: Panathinaikos, con un 75% de probabilidad de ganar (Winamax paga 1.19).",
+     "Hándicap habitual: Panathinaikos -8,5 (11 casas).",
+     "El mercado espera unos 168,5 puntos en total (11 casas)."
+    ],
+    "inj": {
+     "home": [],
+     "away": []
+    }
+   },
+   {
+    "id": "c9142a0f20595831a95dcc83c4c93033",
+    "time": "2026-12-16T19:30:00Z",
+    "note": "Sin apuestas de valor; estas son las más probables.",
+    "home": {
+     "name": "Saski Baskonia",
+     "color": "#c8102e",
+     "abbr": "SAS"
+    },
+    "away": {
+     "name": "FC Barcelona Bàsquet",
+     "color": "#a50044",
+     "abbr": "BAR",
+     "logo": "https://logotyp.us/file/fc-barcelona.svg"
+    },
+    "picks": [
+     {
+      "market": "Resultado",
+      "selection": "Gana FC Barcelona Bàsquet",
+      "odds": 1.7,
+      "prob": 51.4,
+      "edge": -7.4,
+      "k": [
+       "h2h",
+       "FC Barcelona Bàsquet",
+       null,
+       null
+      ],
+      "rec": true,
+      "v": "pass",
+      "why": "Es de las opciones más probables de este partido: las otras casas le dan un 51%, pero Winamax paga 1.70 (implica un 59%). No hay ventaja: es una recomendación por probabilidad y no una apuesta de valor."
+     },
+     {
+      "market": "Hándicap",
+      "selection": "FC Barcelona Bàsquet -0,5",
+      "odds": 1.85,
+      "prob": 51.1,
+      "edge": 0,
+      "k": [
+       "spreads",
+       "FC Barcelona Bàsquet",
+       null,
+       -0.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 3 casas le dan un 51% y el mejor precio que he visto es 1.85 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     },
+     {
+      "market": "Total de puntos",
+      "selection": "Menos de 176,5",
+      "odds": 1.89,
+      "prob": 50.1,
+      "edge": 0,
+      "k": [
+       "totals",
+       "Under",
+       null,
+       176.5
+      ],
+      "ref": true,
+      "why": "Winamax todavía no ofrece esta apuesta. Referencia: 10 casas le dan un 50% y el mejor precio que he visto es 1.89 en otra casa. No sé si en Winamax habrá ventaja.",
+      "rec": true,
+      "v": "pass"
+     }
+    ],
+    "verdict": {
+     "level": "pass",
+     "text": "No hay ventaja clara frente al mercado, así que la app pasaría de este partido. Las recomendadas son las más probables, pero Winamax ya las paga a su precio justo o por debajo."
+    },
+    "summary": [
+     "Favorito del mercado: FC Barcelona Bàsquet, con un 51% de probabilidad de ganar (Winamax paga 1.70).",
+     "Hándicap habitual: FC Barcelona Bàsquet -1,5 (11 casas).",
+     "El mercado espera unos 176,5 puntos en total (10 casas)."
     ],
     "inj": {
      "home": [],
